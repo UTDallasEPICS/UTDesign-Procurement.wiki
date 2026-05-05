@@ -24,6 +24,7 @@
     - Can assign budget
     - Can assign students
     - Can assign mentors
+    - Can assign sponsor company
 - Can assign students and mentors to existing projects
 - Can remove students and mentors from existing projects
 
@@ -52,7 +53,7 @@
     - Total cost for order
     - Total costs per line item
 
-### Remibursement Forms
+### Reimbursement Forms
 ** Talk with Oddrun and Kevin to nail this down more**
 
 
