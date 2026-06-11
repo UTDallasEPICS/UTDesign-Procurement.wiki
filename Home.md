@@ -1,4 +1,4 @@
-# Project Partner UTDesign
+# Project Partner: UTDesign
 
 **UTDesign** is the engineering and computer science capstone program at The University of Texas at Dallas (UTD). The program partners senior undergraduate student teams with external corporate and community sponsors to design, build, and deliver technical solutions for real-world projects. Teams typically consist of 4 to 6 senior Computer Science or Engineering students working under a dual-coaching model guided by an industry project mentor and/or a UTD faculty advisor.
 
@@ -11,10 +11,15 @@ We aim to build a webapp that will replace the current process of procurement of
 # Software Stack
 
 **Frontend/Backend**: Nuxt.js
+
 **Database**: SQLite
+
 **File Storage**: TBD (NPTS specific issue)
+
 **ORM**: Prisma
+
 **Authentication**: Better-Auth, UTD SSO
+
 **Hosting**: UTD Servers (Prod), AWS ECS (Stage)
 
 # Requirements/Specification Pages
