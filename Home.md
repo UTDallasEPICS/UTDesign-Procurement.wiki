@@ -16,8 +16,8 @@ We aim to build a webapp that will replace the current process of procurement of
 | **Database**         | SQLite                              |
 | **File Storage**     | TBD (NPTS specific issue)           |
 | **ORM**              | Prisma                              |
-| **Authentication**   | Better-Auth, UTD SSO                |
-| **Hosting**          | UTD Servers (Prod), AWS ECS (Stage) |
+| **Authentication**   | Better-Auth<br>UTD SSO              |
+| **Hosting**          | Stage: AWS ECS<br>Prod: UTD Servers |
 
 # Requirements/Specification Pages
 
