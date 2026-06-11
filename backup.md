@@ -1,52 +1,59 @@
-# Project Partner UTDesign
+# User Roles & Functionality
 
-**UTDesign** is the engineering and computer science capstone program at The University of Texas at Dallas (UTD). The program partners senior undergraduate student teams with external corporate and community sponsors to design, build, and deliver technical solutions for real-world projects. Teams typically consist of 4 to 6 senior Computer Science or Engineering students working under a dual-coaching model guided by an industry project mentor and/or a UTD faculty advisor.
+### Student
+- Can view existing request and reimbursement forms
+- Can create request and reimbursement forms
+- Can edit request and reimbursement forms after changes have been requested by either mentor or admin
 
-For community-focused initiatives, the program utilizes the **UTDesign EPICS** (Engineering Projects in Community Service) track, pairing student developers with non-profit organizations to deliver sustainable, production-ready software and technology solutions. All engineering assets, source code, and documentation generated over the course of the project cycle are subject to 100% intellectual property (IP) retention by the project partner upon formal handoff at the end of the semester.
+### Mentor
+- Can view request and reimbursement forms submitted by their team
+- Can request changes be made to request and reimbursement forms
+- Can approve request and reimbursement forms so that they go to admin review
 
-# Mission Statement
+### Administrator
+- Can view all request and reimbursement forms reviewed by mentors for all projects
+- Can request changes be made to request and reimbursement forms
+- Can approve request and reimbursement forms so that they can be ordered
+- Can update order with tracking and delivery info
+    - Providing tracking number for delivery
+    - Updating status of order: shipping, delivering, delivered, etc.
+- Can add/edit/delete any vendor info
+    - When adding vendors, can add a tag to them indicating what category of products they sell (Hardware, Chemical, Software, etc.)
+- Can upload excel sheets of request and reimbursement forms to update database
+- Can create new projects
+    - Can assign budget
+    - Can assign students
+    - Can assign mentors
+    - Can assign sponsor company
+- Can assign students and mentors to existing projects
+- Can remove students and mentors from existing projects
 
-We aim to build a webapp that will replace the current process of procurement of resources at UTDesign. The current processes for handling procurement requests, approvals, and record keeping for UTDesign projects are manual and based on organizing Excel sheets. Our webapp will create a unified platform for handling all aspects of procurement for UTDesign outside minus the process of ordering products. We will serve as the single source of truth and management platform for projects, teams, procurement requests, reimbursements, and approval.
+# Site Functionality
+- Should integrate with UTD SSO and provide authentication for non-UTD accounts
+- Should categorize vendors into preferred and non-preferred
 
-# Software Stack
+### Request Forms
+- Should allow requests of the following categories only from preferred vendors
+    - Chemicals
+    - Anything greater than $5000
+    - Software
+- The form should require the following
+    - Project
+    - Date needed by
+    - Expense justification
+    - Additional information
+    - List of items, where each item includes the following
+        - Brief item description
+        - Link to items URL
+        - Part Number
+        - Quantity
+        - Unit Cost
+        - Vendor
+- Should display the following
+    - Total cost for order
+    - Total costs per line item
 
-**Frontend/Backend**: Nuxt.js
-**Database**: SQLite
-**File Storage**: TBD (NPTS specific issue)
-**ORM**: Prisma
-**Authentication**: Better-Auth, UTD SSO
-**Hosting**: UTD Servers (Prod), AWS ECS (Stage)
+### Reimbursement Forms
+** Talk with Oddrun and Kevin to nail this down more**
 
-# Requirements/Specification Pages
 
-### [[User Roles]]
-
-This page details the specific users roles that will exist and what they must capable of.
-
-### [[Data Storage]]
-
-This page details what data is expected to be stored, whether in the database or file storage.
-
-### [[Authentication]]
-
-This page details the requirements for authentication of users.
-
-### [[Request Orders]]
-
-This page details the requirements for procurement requests.
-
-### [[Reimbursement Orders]]
-
-This page details the requirements for reimbursement requests.
-
-### [[Excel Upload]]
-
-This page details the requirements for data upload via Excel files.
-
-### [[Use Case Diagram]]
-
-This page displays a Use Case diagram for the webapp.
-
-### [[User Experience]]
-
-This page details multiple user experience paths to clarify what the user experience should look likea.
