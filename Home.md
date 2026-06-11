@@ -6,7 +6,9 @@ For community-focused initiatives, the program utilizes the **UTDesign EPICS** (
 
 # Mission Statement
 
-We aim to build a webapp that will replace the current process of procurement of resources at UTDesign. The current processes for handling procurement requests, approvals, and record keeping for UTDesign projects are manual and based on organizing Excel sheets. Our webapp will create a unified platform for handling all aspects of procurement for UTDesign outside minus the process of ordering products. We will serve as the single source of truth and management platform for projects, teams, procurement requests, reimbursements, and approval.
+We aim to build a webapp that will replace the current process of procurement of resources at UTDesign. The current processes for handling procurement requests, approvals, and record keeping for UTDesign projects are manual and based on organizing Excel sheets. Our webapp will create a unified platform for handling all aspects of procurement for UTDesign outside minus the process of ordering products.
+
+We will serve as the single source of truth and management platform for projects, teams, procurement requests, reimbursements, and approval.
 
 # Software Stack
 
@@ -21,9 +23,9 @@ We aim to build a webapp that will replace the current process of procurement of
 
 # Requirements/Specification Pages
 
-### [[User Roles]]
+### [[Users]]
 
-This page details the specific users roles that will exist and what they must capable of.
+This page details the user requirements, such as creation, and roles.
 
 ### [[Data Storage]]
 
