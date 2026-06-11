@@ -10,17 +10,14 @@ We aim to build a webapp that will replace the current process of procurement of
 
 # Software Stack
 
-**Frontend/Backend**: Nuxt.js
-
-**Database**: SQLite
-
-**File Storage**: TBD (NPTS specific issue)
-
-**ORM**: Prisma
-
-**Authentication**: Better-Auth, UTD SSO
-
-**Hosting**: UTD Servers (Prod), AWS ECS (Stage)
+| Layer                | Technology Stack                    |
+| ---                  | ---                                 |
+| **Frontend/Backend** | Nuxt.js                             |
+| **Database**         | SQLite                              |
+| **File Storage**     | TBD (NPTS specific issue)           |
+| **ORM**              | Prisma                              |
+| **Authentication**   | Better-Auth, UTD SSO                |
+| **Hosting**          | UTD Servers (Prod), AWS ECS (Stage) |
 
 # Requirements/Specification Pages
 
