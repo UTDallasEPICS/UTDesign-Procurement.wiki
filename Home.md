@@ -27,9 +27,13 @@ We will serve as the single source of truth and management platform for projects
 
 This page details the user requirements, such as creation, and roles.
 
-### [[Data Storage]]
+### [[Vendors]]
 
-This page details what data is expected to be stored, whether in the database or file storage.
+This page details the requirements for vendors, such as creation and preferred vs non-preferred.
+
+### [[Projects]]
+
+This page details the requirements for UTDesign Projects, such as CRUD requirements, etc.
 
 ### [[Authentication]]
 
@@ -53,4 +57,4 @@ This page displays a Use Case diagram for the webapp.
 
 ### [[User Experience]]
 
-This page details multiple user experience paths to clarify what the user experience should look likea.
+This page details multiple user experience paths to clarify what the user experience should look like.
