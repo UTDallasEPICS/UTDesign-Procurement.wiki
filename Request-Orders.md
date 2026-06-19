@@ -16,7 +16,7 @@ When a project team needs to order a resource required for their project (screws
 - Admins can review orders for all projects and can do the following
     - Approve orders
     - Reject orders, providing reasoning for the rejection
-- After a request order has been approved shipping costs can be added to the order by an admin
+- After a request order has been approved shipping costs can be added to the order by an admin (Need to iron this out in further detail)
 
 #### Order Item Requirements
 - Student must provide short justification of purchase, can not exceed 50 words
