@@ -4,11 +4,16 @@ A reimbursement request is a request from a student to be reimbursed for a purch
 
 ### Reimbursement Request Requirements
 
-**The below requirements should be ironed out more with project partner and are subject to change**
-
-- Reimbursement requests must have attached receipt(s)
-- Reimbursement requests must have a date of purchase for items
-- Reimbursement requests must have a vendor for all items
-- Reimbursement requests may have URLs for items if applicable
-- Reimbursement request items should have a justification for their purchase, can not exceed 50 words
-- Reimbursement request items should have a description for their purchase, can not exceed 50 words
+- Reimbursement requests must have attached receipts, and there may be more than one
+- Reimbursement requests must have contain a list of items which have the following requirements
+    - Date of Purchase
+    - Vendor
+    - Unit Price
+    - Quantity
+    - Category
+- Reimbursement requests do not require that all receipt items be entered in as items on the request
+- Reimbursement requests must have a justification and description for their purchase if they belong to one of the following categories
+    - Chemical
+    - Software
+    - Has a quote from vendor (Clarify this with partners)
+- Reimbursement request items may have URLs for items if applicable
