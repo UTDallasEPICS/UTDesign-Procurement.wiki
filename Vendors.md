@@ -8,5 +8,6 @@ Vendors are fairly self explanatory, but within the context of this project we n
 - Vendors must have a name
 - Vendors must have a URL to their website
 - Vendors must be categorized as preferred or non-preferred
-- Students must be able to view all vendors when adding an item to a [request order](Request-Orders#request-order-requirements)
-- Students must be able to add new vendor information on [request orders](Request-Orders#request-order-requirements) for approval or rejection by admin
+- Vendors must have a list of approved [categories](Item-Categories#item-category-requirements) that can be ordered from them
+- Students must be able to view all vendors when adding an item to a [request order](Request-Orders#request-order-requirements) or [reimbursement order](Reimbursement-Orders#reimbursement-request-requirements)
+- Students must be able to add new vendor information on [request orders](Request-Orders#request-order-requirements) or [reimbursement order](Reimbursement-Orders#reimbursement-request-requirements) for approval or rejection by admin

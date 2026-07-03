@@ -13,7 +13,10 @@ A reimbursement request is a request from a student to be reimbursed for a purch
     - Category
 - Reimbursement requests do not require that all receipt items be entered in as items on the request
 - Reimbursement requests must have a justification and description for their purchase if they belong to one of the following categories
-    - Chemical
     - Software
-    - Has a quote from vendor (Clarify this with partners)
+        - Software reimbursement requires proof of OIT approval for reimbursement
+    - Chemical
+    - Has a quote from vendor
+        - Must upload quote for items
+- Reimbursement requests must support file uploads
 - Reimbursement request items may have URLs for items if applicable

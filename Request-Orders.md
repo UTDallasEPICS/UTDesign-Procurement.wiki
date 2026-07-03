@@ -14,9 +14,9 @@ When a project team needs to order a resource required for their project (screws
     - Approve orders
     - Reject orders, providing reasoning for the rejection
 - Admins can review orders for all projects and can do the following
-    - Approve orders
     - Reject orders, providing reasoning for the rejection
-- After a request order has been approved shipping costs can be added to the order by an admin (Need to iron this out in further detail)
+    - Add additional costs  (Needs to be discussed with partner in more detail)
+    - Optionally add tracking info for items in the order
 
 #### Order Item Requirements
 - Student must provide short justification of purchase, can not exceed 50 words
@@ -25,11 +25,9 @@ When a project team needs to order a resource required for their project (screws
 - Student must provide part number
 - Student must provide quanity of item
 - Student must provide unit price
-- Student must provide item category (Chemical, Software, etc)
-- Student must select vendor from known vendors
+- Student must provide [item category](Item-Categories#item-category-requirements)
+- Student must have option to upload a file as additional info for the item (quote, zipfile, etc.)
+- Student must select [vendor](Vendors#vendor-requirements) from known vendors
     - If vendor is not known, must fill out vendor info that the vendor can be approved
 - Price must be shown based on item unit price and quanity
-- Must display error if the vendor is not a preferred vendor and the item category is one of the following
-    - Software
-    - Chemical
-    - Unit price exceeds $1000
+- Must display error if item category is prohibited for that vendor

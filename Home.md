@@ -47,14 +47,11 @@ This page details the requirements for procurement requests.
 
 This page details the requirements for reimbursement requests.
 
+### [[Item Categories]]
+
+This page details requirements for item categories for request and reimbursement orders.
+
 ### [[Excel Upload]]
 
 This page details the requirements for data upload via Excel files.
 
-### [[Use Case Diagram]]
-
-This page displays a Use Case diagram for the webapp.
-
-### [[User Experience]]
-
-This page details multiple user experience paths to clarify what the user experience should look like.
