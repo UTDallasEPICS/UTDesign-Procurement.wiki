@@ -13,3 +13,4 @@ A UTDesign project is some project either for CAPSTONE or EPICS where a team of 
 - Projects must have a record of [request orders](Request-Orders) and [reimbursement orders](Reimbursement-Orders)
 - Projects must have an associated department (EPICS, CAPSTONE, etc.)
 - Projects must have a record of previous teams
+- Projects must be able to be archived/unarchived by admins
