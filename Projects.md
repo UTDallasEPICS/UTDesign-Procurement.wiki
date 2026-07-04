@@ -6,8 +6,8 @@ A UTDesign project is some project either for CAPSTONE or EPICS where a team of 
 
 - Projects must have a budget
 - Projects must have an available balance
-- Projects must have a team of students
-- Project must have at least one mentor
+- Projects can have a team of students (Projects can exist momentarily without any team assigned to them)
+- Projects can have at least one mentor
 - Projects must have a project ID
 - Project IDs must be accurate to projects that predate this webapp
 - Projects must have a record of [request orders](Request-Orders) and [reimbursement orders](Reimbursement-Orders)

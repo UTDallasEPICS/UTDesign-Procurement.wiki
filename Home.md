@@ -51,7 +51,7 @@ This page details the requirements for reimbursement requests.
 
 This page details requirements for item categories for request and reimbursement orders.
 
-### [[Excel Upload]]
+### [[Excel Upload Download]]
 
-This page details the requirements for data upload via Excel files.
+This page details the requirements for data upload/download via Excel files.
 
