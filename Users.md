@@ -20,10 +20,10 @@
 - Can view all request and reimbursement forms reviewed by mentors for all projects
     - Must view all requests and reimbursement on a project basis
     - Should not be able to view a request or reimbursement order outside the context of a project
-- Can request changes be made to request and reimbursement forms
+- Can request changes be made to items on request and reimbursement forms
 - Can mark requests as ordered
 - Can mark reimbursements as being dispersed
-- Can reject request and reimbursement forms
+- Can reject items on request and reimbursement forms
 - Can view requests for tracking and shipping info for approved orders
 - Can attach the following costs to a request when it has been ordered (Need to have meeting with partner to discuss this in more detail)
     - Shipping costs
